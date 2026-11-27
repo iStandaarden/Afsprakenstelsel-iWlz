@@ -73,9 +73,9 @@ In de [release notes](./welkom/release_notes.md) is per artikel aangegeven wat d
 
     ---
 
-    In het Informatiemodel iStandaarden liggen de specificaties voor de registers vast. Het model biedt een totaaloverzicht van de lopende releases en ziet u welke releases in ontwikkeling zijn.
+    In het Informatiemodel iStandaarden liggen de specificaties voor de registers vast. Het model biedt een totaaloverzicht van de lopende releases en van de releases die in ontwikkeling zijn.
 
-    U vindt er ook de informatiemodellen van de iWmo, iJw, iEb en iPgb.
+Het Informatiemodel iStandaarden bevat ook de specificaties voor de berichtenstandaarden iWlz, iWmo, iJw, iEb en iPgb.
 
     [lees verder](https://informatiemodel.istandaarden.nl/)
 
