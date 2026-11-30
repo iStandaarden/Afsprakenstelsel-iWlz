@@ -37,7 +37,7 @@ De publieke sleutel van de VECOZO G4 rootcertificaat is te downloaden van de VEC
 
 ### 2.4 Controle op IP-adressen
 
-Een deelnemer kan alleen vanaf geregistreerde IP-adressen verbinding maken met het iWlz-netwerkmodel. De IP-adressen kunnen worden geregistreerd bij VECOZO door de contactpersoon VECOZO van de deelnemer. De toegang wordt geweigerd als er geen of een onjuist IP-adres is geregistreerd bij de betreffende deelnemer: [https://www.vecozo.nl/support/controle-op-ip-adressen/ip-adres-registreren/hoe-kan-ik-mijn-ip-adres-registreren](https://www.vecozo.nl/support/controle-op-ip-adressen/ip-adres-registreren/hoe-kan-ik-mijn-ip-adres-registreren).
+Een deelnemer kan alleen vanaf geregistreerde IP-adressen verbinding maken met het iWlz-netwerkmodel. De IP-adressen kunnen worden geregistreerd bij VECOZO door de contactpersoon VECOZO van de deelnemer. De toegang wordt geweigerd als er geen of een onjuist IP-adres is geregistreerd bij de betreffende deelnemer: [https://www.vecozo.nl/support/Account/systeemcertificaat/hoe-kan-ik-mijn-ip-adres-registreren/](https://www.vecozo.nl/support/Account/systeemcertificaat/hoe-kan-ik-mijn-ip-adres-registreren/).
 
 ### 2.5 Digitaal ondertekenen van access tokens
 

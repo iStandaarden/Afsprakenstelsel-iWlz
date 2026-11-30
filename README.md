@@ -27,9 +27,8 @@ Voor verdere toelichting op de aanpassing hiervan zie Beheer van de publicatie.
   - [3.2 `main`-branch en `future`-branch](#32-main-branch-en-future-branch)
     - [3.2.1 Publicatie 'main' branch (current)](#321-publicatie-main-branch-current)
     - [3.2.2 Publicatie `future` branch (future)](#322-publicatie-future-branch-future)
-  - [4. PDF generatie](#4-pdf-generatie)
-  - [5. Overige instellingen publicatie](#5-overige-instellingen-publicatie)
-  - [6. Framework](#6-framework)
+  - [4. Overige instellingen publicatie](#4-overige-instellingen-publicatie)
+  - [5. Framework](#5-framework)
 
 
 
@@ -237,32 +236,7 @@ Verwijderen versies:
 2. pas versions.json aan
 3. verwijder eventueel ook de directories (gaat makkelijkste in VSC)
 
-## 4. PDF generatie
-Met elke publicatie wordt er een PDF gegeneerd die beschikbaar en te downloaden is via https://istandaarden.github.io/Afsprakenstelsel-iWlz/pdf/afsprakenstelsel-iWlz.pdf
-
-De instellingen van de PDF-generatie staan in het bestand `mkdocs.yml` onder de sectie **- plugins**:
-
-```yml
-  - with-pdf:
-      enabled_if_env: ENABLED_PDF_EXPORT
-      cover_title: Afsprakenstelsel iWlz
-      cover_subtitle: pdf van Afsprakenstelsel iWlz https://istandaarden.github.io/Afsprakenstelsel-iWlz/
-      cover_logo: docs/assets/ZinBanner.png
-      copyright: "iStandaarden.nl"
-      output_path: pdf/afsprakenstelsel-iWlz.pdf
-      toc_title: Inhoudsopgave
-      toc_level: 2
-      # heading_shift: true
-      # ordered_chapter_level: 2
-      cover: true
-      back_cover: false
-``` 
-
-
-
-
-
-## 5. Overige instellingen publicatie
+## 4. Overige instellingen publicatie
 Hieronder volgt een korte beschrijving van de overige onderdelen.
 
 ```bash
@@ -278,7 +252,7 @@ Hieronder volgt een korte beschrijving van de overige onderdelen.
 ```
 
 
-## 6. Framework
+## 5. Framework
 
 De publicatie maakt gebruik van de volgende onderdelen: 
 

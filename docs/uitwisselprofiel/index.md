@@ -26,7 +26,7 @@ De uitwisselprofielen bevatten specifieke afspraken per register. In ieder uitwi
 
     ---
 
-    Specifieke afspraken en technische specificaties voor aansluiting op het Leveringregister.
+    Specifieke afspraken en technische specificaties voor aansluiting op het Leveringsregister.
 
     [:octicons-arrow-right-24: lees verder](./uitwisselprofiel_levering.md)
 
