@@ -858,7 +858,7 @@ Er kan niet geacteerd worden namens een partij (subject), omdat hier geen rechte
 Mogelijke oorzaken zijn:
   - Het IP-adres is niet geregistreerd bij het authenticatiemiddel.
   - Het authenticatiemiddel kan geblokkeerd zijn. Neem contact op met de VECOZO contactpersoon binnen uw organisatie, deze kan in de portaal van VECOZO controleren of uw IP-adres is opgenomen in de lijst van IP-adressen.
-  - Zie VECOZO website: [https://www.vecozo.nl/support/controle-op-ip-adressen/ip-adres-registreren/hoe-kan-ik-mijn-ip-adres-registreren/](https://www.vecozo.nl/support/controle-op-ip-adressen/ip-adres-registreren/hoe-kan-ik-mijn-ip-adres-registreren/)
+  - Zie VECOZO website: [https://www.vecozo.nl/support/Account/systeemcertificaat/hoe-kan-ik-mijn-ip-adres-registreren/](https://www.vecozo.nl/support/Account/systeemcertificaat/hoe-kan-ik-mijn-ip-adres-registreren/)
 
 #### [04] 403 Invalid Client Certificate
 
@@ -971,7 +971,7 @@ De toegang werd geweigerd, omdat er mogelijk een access token ontbrak. Controlee
 Mogelijke oorzaken zijn:
   - Het IP-adres is niet geregistreerd bij het authenticatiemiddel.
   - Het authenticatiemiddel kan geblokkeerd zijn. Neem contact op met de VECOZO contactpersoon binnen uw organisatie, deze kan in de portaal van VECOZO controleren of uw IP-adres is opgenomen in de lijst van IP-adressen.
-  - Voor meer informatie ga naar: [https://www.vecozo.nl/support/controle-op-ip-adressen/ip-adres-registreren/hoe-kan-ik-mijn-ip-adres-registreren/](https://www.vecozo.nl/support/controle-op-ip-adressen/ip-adres-registreren/hoe-kan-ik-mijn-ip-adres-registreren/)
+  - Voor meer informatie ga naar: [https://www.vecozo.nl/support/Account/systeemcertificaat/hoe-kan-ik-mijn-ip-adres-registreren/](https://www.vecozo.nl/support/Account/systeemcertificaat/hoe-kan-ik-mijn-ip-adres-registreren/)
 
 #### [06] 403 Invalid Client Certificate
 

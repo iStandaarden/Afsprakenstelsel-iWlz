@@ -12,23 +12,48 @@ Het doel van iWlz is het bevorderen van een snelle en soepele informatieoverdrac
 
 Zorginstituut Nederland is verantwoordelijk voor het beheer van de iStandaarden. Dit beheer heeft een eigen dynamiek, met regelmatige actualisaties en wijzigingen die buiten het afsprakenstelsel plaatsvinden. Daarom is ervoor gekozen om de iStandaard iWlz niet integraal op te nemen in het Afsprakenstelsel iWlz, maar ernaar te verwijzen. Op die manier blijft de standaard actueel zonder dat het afsprakenstelsel telkens hoeft te worden aangepast.
 
-Informatie over de iStandaard iWlz is ondergebracht op twee locaties:
+<div class="grid cards" markdown>
 
--   [www.istandaarden.nl/iwlz](https://www.istandaarden.nl/iwlz) voor algemene documentatie en toelichting
--   [github.com/iStandaarden](https://github.com/iStandaarden) voor technische specificaties zoals XSD’s en codelijsten
+-   :material-monitor-dashboard:{ .lg .middle } __Informatiemodel iStandaarden__
+
+    ---
+
+    In het Informatiemodel iStandaarden liggen de specificaties voor de registers vast. Het model biedt een totaaloverzicht van de lopende releases en van de releases die in ontwikkeling zijn.
     
+    Het Informatiemodel iStandaarden bevat ook de specificaties voor de berichtenstandaarden iWlz, iWmo, iJw, iEb en iPgb.
+    
+    [lees verder](https://informatiemodel.istandaarden.nl/) 
 
-Onderstaand overzicht toont de relevante GitHub-repositories voor iWlz:
+-   :material-graphql:{ .lg .middle } __Documentatie Koppelvlakspecificaties__
+
+    ---
+
+    De toegang tot de gegevens in het netwerkmodel verloopt GraphQL. Hiervoor zijn per register GraphQL specificaties opgesteld. De documentatie bij deze technische specificaties en notificaties is te vinden op de Documentatie Koppelvlakspecificaties site.
+
+    [lees verder](https://istandaarden.github.io/koppelvlakspecificatie-netwerkmodel/)
+
+
+-   :material-information-outline:{ .lg .middle } __Portaal voor iStandaarden in de Zorg en Ondersteuning__
+
+    ---
+
+    Alles over **iStandaarden**: van beheer, governance en samenwerking met de keten tot het informatiemodel voor veilige en eenduidige gegevensuitwisseling in de zorg.
+
+    [lees verder](https://www.istandaarden.nl)
+
+-   :material-lan:{ .lg .middle } __Het Netwerkmodel__
+
+    ---
+
+    Het Netwerkmodel iWlz vervangt het huidige berichtenverkeer binnen de Wlz. Gegevens blijven bij de bron en zijn beschikbaar voor geautoriseerde partijen: betrouwbaar en actueel. Lees er meer over op de website van iStandaarden.
+
+    [lees verder](https://www.istandaarden.nl/algemeen/map/netwerkmodel)
+
+</div>
+    
 
 | **Repository**                                                                     | **Beschrijving**                                           |
 | :--------------------------------------------------------------------------------- | :--------------------------------------------------------- |
-| [iWlz-bemiddeling](https://github.com/iStandaarden/iWlz-bemiddeling)               | Koppelvlakspecificatie voor het Bemiddelingsregister       |
-| [iWlz-indicatie](https://github.com/iStandaarden/iWlz-indicatie)                   | Koppelvlakspecificatie voor het Indicatieregister          |
-| [iWlz-levering](https://github.com/iStandaarden/iWlz-levering)                     | Koppelvlakspecificatie voor het Leveringsregister)         |
 | [iWlz-adresboek-public](https://github.com/iStandaarden/iWlz-adresboek-public)     | Tijdelijk alternatief voor aansluiting op ZorgAB           |
-| [iWlz-codelijsten-APiWlz](https://github.com/iStandaarden/iWlz-codelijsten-APiWlz) | Codelijsten iStandaard iWlz                                |
-| [iWlz-generiek](https://github.com/iStandaarden/iWlz-generiek)                     | Koppelvlak specificaties met netwerk brede functionaliteit |
-| [iWlz-Xslt](https://github.com/iStandaarden/iWlz-Xslt)                             | XSLT-transformaties voor iWlz-berichten                    |
-| [iWlz-Xsd](https://github.com/iStandaarden/iWlz-Xsd)                               | XSD’s voor de iWlz-standaard                               |
 
 Het releasebeleid van het afsprakenstelsel iWlz netwerkmodel is te vinden in het [[|artikel Releasebeleid]].

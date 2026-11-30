@@ -70,12 +70,14 @@ plugins:
 extra_css:
   - css/zin.css
   - css/mermaid-zoom.css
+  - css/print.css
 
 # extra JavaScript
 extra_javascript:
-  - https://unpkg.com/mermaid/dist/mermaid.min.js
+  - https://unpkg.com/mermaid@11/dist/mermaid.min.js
+  - https://unpkg.com/svg-pan-zoom@3.6.2/dist/svg-pan-zoom.min.js
   - assets/javascripts/mermaid-zoom.js
-  - https://unpkg.com/bpmn-js@17.11.1/dist/bpmn-navigated-viewer.production.min.js
+  - https://unpkg.com/bpmn-js@18.31.1/dist/bpmn-navigated-viewer.production.min.js
   - assets/javascripts/bpmn-viewer.js
   - assets/javascripts/external-links.js
 

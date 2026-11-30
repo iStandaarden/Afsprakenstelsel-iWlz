@@ -1,4 +1,9 @@
-mkdocs-material 
-mkdocs-glightbox 
-mike 
-mkdocs-git-revision-date-localized-plugin
+# Vaste versies voor een reproduceerbare build (bijgewerkt 30-11-2026).
+# MkDocs 2.x werkt niet met Material for MkDocs; daarom blijft mkdocs op 1.x.
+mkdocs==1.6.1
+mkdocs-material==9.8.2
+mike==2.2.0
+mkdocs-glightbox==0.5.3
+mkdocs-git-revision-date-localized-plugin==1.7.2
+pymdown-extensions==13.1.2
+markdown==3.11.4
